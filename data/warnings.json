@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T00:54:06.048746+05:30",
+ "updated": "2026-12-09T04:51:22.812417+05:30",
  "items": [
   {
    "title": "Flood Warning for Amban Ganga Sub Basin - RED",
@@ -35,13 +35,6 @@
    "time": "17:15",
    "pdf": "https://www.dmc.gov.lk/images/dmcreports/Flood_Warning_for_Mahaweli_River_-_No_02_-RED_2026__1796730339.pdf",
    "level": "red"
-  },
-  {
-   "title": "Flood Warning for Mundeni Aru (Extended)",
-   "date": "2026-12-08",
-   "time": "15:00",
-   "pdf": "https://www.dmc.gov.lk/images/dmcreports/Flood_Warning__for_Mundeni_Aru_-_No_02_-_(Extended_warning)_2026__1796723660.pdf",
-   "level": "amber"
   }
  ]
 }
