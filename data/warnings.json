@@ -1,0 +1,54 @@
+{
+ "updated": "2026-12-08T20:39:39.541801+05:30",
+ "items": [
+  {
+   "title": "Flood Warning for Amban Ganga Sub Basin - RED",
+   "date": "2026-12-08",
+   "time": "19:30",
+   "pdf": "https://www.dmc.gov.lk/images/dmcreports/Flood_Warning_for_Amban_Ganga_Sub_basin_in_Mahaweli_River_Basin_-_No_02_2026__1796742430.pdf",
+   "level": "red"
+  },
+  {
+   "title": "Flood Warning for Kala Oya Basin - 02",
+   "date": "2026-12-08",
+   "time": "19:00",
+   "pdf": "https://www.dmc.gov.lk/images/dmcreports/Flood_warning_for_Kala_Oya_Basin_-_NO_02_(2026__1796739406.pdf",
+   "level": "amber"
+  },
+  {
+   "title": "Flood warning For Mee Oya Basin",
+   "date": "2026-12-08",
+   "time": "17:45",
+   "pdf": "https://www.dmc.gov.lk/images/dmcreports/Flood_warning_for_Mee_Oya_Basin_-_No_01_-_2026__1796735515.pdf",
+   "level": "amber"
+  },
+  {
+   "title": "Flood Warning for Yan Oya",
+   "date": "2026-12-08",
+   "time": "17:30",
+   "pdf": "https://www.dmc.gov.lk/images/dmcreports/Flood_warning_for_Yan_Oya_Basin_-_No_01_-_2026__1796733380.pdf",
+   "level": "amber"
+  },
+  {
+   "title": "Flood Warning for Mahaweli River - RED",
+   "date": "2026-12-08",
+   "time": "17:15",
+   "pdf": "https://www.dmc.gov.lk/images/dmcreports/Flood_Warning_for_Mahaweli_River_-_No_02_-RED_2026__1796730339.pdf",
+   "level": "red"
+  },
+  {
+   "title": "Flood Warning for Mundeni Aru (Extended)",
+   "date": "2026-12-08",
+   "time": "15:00",
+   "pdf": "https://www.dmc.gov.lk/images/dmcreports/Flood_Warning__for_Mundeni_Aru_-_No_02_-_(Extended_warning)_2026__1796723660.pdf",
+   "level": "amber"
+  },
+  {
+   "title": "Flood Warning for Malwathu Oya Basin",
+   "date": "2026-12-08",
+   "time": "14:30",
+   "pdf": "https://www.dmc.gov.lk/images/dmcreports/Flood_warning_for_Malwathu_Oya_Basin_-_NO_01_(2026__1796720995.pdf",
+   "level": "amber"
+  }
+ ]
+}

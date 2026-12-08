@@ -1,0 +1,42 @@
+name: Update river data from DMC
+
+on:
+  schedule:
+    - cron: "7 * * * *"    # GitHub often delays/skips schedules; runs queue behind each other (see concurrency), so one is nearly always polling
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: dmc-data
+  cancel-in-progress: true   # a stuck run must never block the next one
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 345
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install PDF tools
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+
+      - name: Run parser tests
+        run: python3 scripts/test_dmc_fetch.py
+
+      - name: Poll DMC every 4 minutes and publish new bulletins
+        run: |
+          git config user.name "diya-alert-bot"
+          git config user.email "actions@users.noreply.github.com"
+          for i in $(seq 1 85); do
+            python3 scripts/dmc_fetch.py || echo "fetch failed, will retry"
+            if [ -n "$(git status --porcelain data/latest.json data/warnings.json)" ]; then
+              git add data/latest.json data/last_bulletin.txt data/warnings.json
+              git commit -m "Update river data ($(date -u +%Y-%m-%dT%H:%MZ))"
+              git pull -q --rebase && git push || echo "push failed, will retry"
+            else
+              echo "No new bulletin"
+            fi
+            sleep 240
+          done

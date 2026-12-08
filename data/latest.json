@@ -1,0 +1,772 @@
+{
+ "source": "Disaster Management Centre, Sri Lanka (dmc.gov.lk)",
+ "issued": "2026-12-08T21:30:00+05:30",
+ "stations": [
+  {
+   "key": "kelani_ganga_nagalagam_street",
+   "river": "Kelani Ganga",
+   "station": "Nagalagam Street",
+   "unit": "ft",
+   "alert": 1.219,
+   "minor": 1.524,
+   "major": 2.134,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 0.305
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 0.366
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": null
+  },
+  {
+   "key": "kelani_ganga_hanwella",
+   "river": "Kelani Ganga",
+   "station": "Hanwella",
+   "unit": "m",
+   "alert": 6.5,
+   "minor": 7.5,
+   "major": 9.5,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 2.32
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 2.34
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 12.6
+  },
+  {
+   "key": "kelani_ganga_glencourse",
+   "river": "Kelani Ganga",
+   "station": "Glencourse",
+   "unit": "m",
+   "alert": 15.0,
+   "minor": 15.5,
+   "major": 19.0,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 10.66
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 10.76
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 16.2
+  },
+  {
+   "key": "kelani_ganga_kithulgala",
+   "river": "Kelani Ganga",
+   "station": "Kithulgala",
+   "unit": "m",
+   "alert": 3.0,
+   "minor": 4.0,
+   "major": 6.0,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 1.92
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 2.02
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 18.9
+  },
+  {
+   "key": "gurugoda_oya_holombuwa",
+   "river": "Gurugoda Oya",
+   "station": "Holombuwa",
+   "unit": "m",
+   "alert": 3.0,
+   "minor": 4.0,
+   "major": 6.0,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 2.3
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 2.26
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 28.4
+  },
+  {
+   "key": "seethawaka_ganga_deraniyagala",
+   "river": "Seethawaka Ganga",
+   "station": "Deraniyagala",
+   "unit": "m",
+   "alert": 4.8,
+   "minor": 5.8,
+   "major": 7.0,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 0.94
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 0.93
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 20.7
+  },
+  {
+   "key": "kehelgamu_oya_norwood",
+   "river": "Kehelgamu Oya",
+   "station": "Norwood",
+   "unit": "m",
+   "alert": 1.5,
+   "minor": 3.0,
+   "major": 4.5,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 1.16
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 1.16
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 20.2
+  },
+  {
+   "key": "kalu_ganga_putupaula",
+   "river": "Kalu Ganga",
+   "station": "Putupaula",
+   "unit": "m",
+   "alert": 3.0,
+   "minor": 4.0,
+   "major": 5.0,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 0.64
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 0.6
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 4.5
+  },
+  {
+   "key": "kalu_ganga_ellagawa",
+   "river": "Kalu Ganga",
+   "station": "Ellagawa",
+   "unit": "m",
+   "alert": 10.0,
+   "minor": 10.7,
+   "major": 12.2,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 5.38
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 5.39
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 8.8
+  },
+  {
+   "key": "kalu_ganga_rathnapura",
+   "river": "Kalu Ganga",
+   "station": "Rathnapura",
+   "unit": "m",
+   "alert": 5.2,
+   "minor": 7.5,
+   "major": 9.5,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 1.91
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 1.95
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 9.1
+  },
+  {
+   "key": "maguru_ganga_magura",
+   "river": "Maguru Ganga",
+   "station": "Magura",
+   "unit": "m",
+   "alert": 4.0,
+   "minor": 6.0,
+   "major": 7.5,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 1.77
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 1.78
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 6.0
+  },
+  {
+   "key": "kuda_ganga_kalawellawa_millakanda",
+   "river": "Kuda Ganga",
+   "station": "Kalawellawa - Millakanda",
+   "unit": "m",
+   "alert": 5.0,
+   "minor": 6.5,
+   "major": 8.0,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 2.92
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 2.9
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 6.0
+  },
+  {
+   "key": "gin_ganga_baddegama",
+   "river": "Gin Ganga",
+   "station": "Baddegama",
+   "unit": "m",
+   "alert": 3.5,
+   "minor": 4.0,
+   "major": 5.0,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 1.82
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 1.78
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 1.8
+  },
+  {
+   "key": "gin_ganga_thawalama",
+   "river": "Gin Ganga",
+   "station": "Thawalama",
+   "unit": "m",
+   "alert": 4.0,
+   "minor": 6.0,
+   "major": 7.5,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 1.97
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 1.97
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 3.8
+  },
+  {
+   "key": "nilwala_ganga_panadugama",
+   "river": "Nilwala Ganga",
+   "station": "Panadugama",
+   "unit": "m",
+   "alert": 5.0,
+   "minor": 6.0,
+   "major": 7.5,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 5.01
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 4.98
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 11.1
+  },
+  {
+   "key": "nilwala_ganga_pitabeddara",
+   "river": "Nilwala Ganga",
+   "station": "Pitabeddara",
+   "unit": "m",
+   "alert": 4.0,
+   "minor": 5.0,
+   "major": 6.5,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 1.67
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 1.67
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 1.6
+  },
+  {
+   "key": "urubokka_ganga_urawa",
+   "river": "Urubokka Ganga",
+   "station": "Urawa",
+   "unit": "m",
+   "alert": 2.5,
+   "minor": 4.0,
+   "major": 6.0,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 1.13
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 1.13
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 7.2
+  },
+  {
+   "key": "walawe_ganga_moraketiya",
+   "river": "Walawe Ganga",
+   "station": "Moraketiya",
+   "unit": "m",
+   "alert": 3.0,
+   "minor": 5.0,
+   "major": 7.0,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 2.12
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 2.15
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 3.6
+  },
+  {
+   "key": "kirindi_oya_thanamalwila",
+   "river": "Kirindi Oya",
+   "station": "Thanamalwila",
+   "unit": "m",
+   "alert": 4.0,
+   "minor": 5.0,
+   "major": 5.5,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 1.92
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 1.94
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 33.9
+  },
+  {
+   "key": "kirindi_oya_wellawaya",
+   "river": "Kirindi Oya",
+   "station": "Wellawaya",
+   "unit": "m",
+   "alert": 4.4,
+   "minor": 5.4,
+   "major": 5.9,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 1.9
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 1.84
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 27.7
+  },
+  {
+   "key": "kuda_oya_kuda_oya",
+   "river": "Kuda Oya",
+   "station": "Kuda Oya",
+   "unit": "m",
+   "alert": 6.9,
+   "minor": 8.4,
+   "major": 8.8,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 2.07
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 2.1
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 37.6
+  },
+  {
+   "key": "menik_ganga_katharagama",
+   "river": "Menik Ganga",
+   "station": "Katharagama",
+   "unit": "m",
+   "alert": 4.0,
+   "minor": 4.6,
+   "major": 6.5,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 2.0
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 1.88
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 39.8
+  },
+  {
+   "key": "kumbukkan_oya_nakkala",
+   "river": "Kumbukkan Oya",
+   "station": "Nakkala",
+   "unit": "m",
+   "alert": 5.0,
+   "minor": 6.0,
+   "major": 7.5,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 5.49
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 5.28
+    }
+   ],
+   "remarks": "Alert",
+   "trend": "Falling",
+   "rain24h": 14.4
+  },
+  {
+   "key": "heda_oya_siyambalanduwa",
+   "river": "Heda Oya",
+   "station": "Siyambalanduwa",
+   "unit": "m",
+   "alert": 4.5,
+   "minor": 6.0,
+   "major": 7.0,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 3.2
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 3.14
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 23.1
+  },
+  {
+   "key": "maduru_oya_padiyathalawa",
+   "river": "Maduru Oya",
+   "station": "Padiyathalawa",
+   "unit": "m",
+   "alert": 4.0,
+   "minor": 4.5,
+   "major": 6.0,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 3.7
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 3.25
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 75.9
+  },
+  {
+   "key": "mahaweli_ganga_weraganthota",
+   "river": "Mahaweli Ganga",
+   "station": "Weraganthota",
+   "unit": "m",
+   "alert": 5.0,
+   "minor": 6.0,
+   "major": 8.0,
+   "readings": [],
+   "remarks": null,
+   "trend": null,
+   "rain24h": 118.2
+  },
+  {
+   "key": "mahaweli_ganga_peradeniya",
+   "river": "Mahaweli Ganga",
+   "station": "Peradeniya",
+   "unit": "m",
+   "alert": 5.0,
+   "minor": 7.0,
+   "major": 9.0,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 5.15
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 5.15
+    }
+   ],
+   "remarks": "Alert",
+   "trend": null,
+   "rain24h": 34.5
+  },
+  {
+   "key": "mahaweli_ganga_nawalapitiya",
+   "river": "Mahaweli Ganga",
+   "station": "Nawalapitiya",
+   "unit": "m",
+   "alert": 3.5,
+   "minor": 5.0,
+   "major": 6.0,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 1.87
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 1.93
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 42.7
+  },
+  {
+   "key": "badulu_oya_thaldena",
+   "river": "Badulu Oya",
+   "station": "Thaldena",
+   "unit": "m",
+   "alert": 3.0,
+   "minor": 4.0,
+   "major": 5.0,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 3.1
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 2.98
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 67.5
+  },
+  {
+   "key": "yan_oya_horowpothana",
+   "river": "Yan Oya",
+   "station": "Horowpothana",
+   "unit": "m",
+   "alert": 6.0,
+   "minor": 7.5,
+   "major": 10.5,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 7.15
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 7.16
+    }
+   ],
+   "remarks": "Alert",
+   "trend": "Rising",
+   "rain24h": 4.9
+  },
+  {
+   "key": "mukunu_oya_yaka_wewa",
+   "river": "Mukunu Oya",
+   "station": "Yaka Wewa",
+   "unit": "m",
+   "alert": 4.0,
+   "minor": 5.0,
+   "major": 6.0,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 0.67
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 0.67
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 2.6
+  },
+  {
+   "key": "malwathu_oya_thanthirimale",
+   "river": "Malwathu Oya",
+   "station": "Thanthirimale",
+   "unit": "m",
+   "alert": 5.0,
+   "minor": 6.8,
+   "major": 7.8,
+   "readings": [],
+   "remarks": null,
+   "trend": null,
+   "rain24h": 0.0
+  },
+  {
+   "key": "mee_oya_galgamuwa",
+   "river": "Mee Oya",
+   "station": "Galgamuwa",
+   "unit": "m",
+   "alert": 4.84,
+   "minor": 5.94,
+   "major": 8.0,
+   "readings": [],
+   "remarks": null,
+   "trend": null,
+   "rain24h": 5.0
+  },
+  {
+   "key": "maha_oya_badalgama",
+   "river": "Maha Oya",
+   "station": "Badalgama",
+   "unit": "m",
+   "alert": 5.0,
+   "minor": 6.2,
+   "major": 9.6,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 3.85
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 3.92
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 53.4
+  },
+  {
+   "key": "maha_oya_giriulla",
+   "river": "Maha Oya",
+   "station": "Giriulla",
+   "unit": "m",
+   "alert": 5.5,
+   "minor": 6.5,
+   "major": 7.5,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 3.24
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 3.35
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 41.8
+  },
+  {
+   "key": "attanagalu_oya_dunamale",
+   "river": "Attanagalu Oya",
+   "station": "Dunamale",
+   "unit": "m",
+   "alert": 3.3,
+   "minor": 4.4,
+   "major": 5.5,
+   "readings": [
+    {
+     "time": "2026-12-08T20:00:00+05:30",
+     "level": 2.26
+    },
+    {
+     "time": "2026-12-08T21:00:00+05:30",
+     "level": 2.34
+    }
+   ],
+   "remarks": "Normal",
+   "trend": null,
+   "rain24h": 16.9
+  }
+ ],
+ "pdf": "https://www.dmc.gov.lk/images/dmcreports/Water_level_&_Rainfall_2026__1796746092.pdf"
+}
