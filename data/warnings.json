@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T04:51:22.812417+05:30",
+ "updated": "2026-12-09T09:51:13.544687+05:30",
  "items": [
   {
    "title": "Flood Warning for Amban Ganga Sub Basin - RED",
@@ -28,13 +28,6 @@
    "time": "17:30",
    "pdf": "https://www.dmc.gov.lk/images/dmcreports/Flood_warning_for_Yan_Oya_Basin_-_No_01_-_2026__1796733380.pdf",
    "level": "amber"
-  },
-  {
-   "title": "Flood Warning for Mahaweli River - RED",
-   "date": "2026-12-08",
-   "time": "17:15",
-   "pdf": "https://www.dmc.gov.lk/images/dmcreports/Flood_Warning_for_Mahaweli_River_-_No_02_-RED_2026__1796730339.pdf",
-   "level": "red"
   }
  ]
 }

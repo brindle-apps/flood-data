@@ -1,106 +1,153 @@
-                                                                     0
+                                                                    0
 
 
 
 
-                                            Islandwide Water Level & Rainfall Situation in Major Rivers
-          DATE :       9-Dec-2026                                                                             TIME :    6:30 AM
-                                                                 Gauging Station                                                      Water
-                                                                                                  Water    Water                                    21 Hr RF
-                                                                                   Minor   Major                                       Level
-  River Basin       Tributory/River                                        Alert                 Level at Level at      Remarks                     in mm at
-                                                       Station      Unit           Flood   Flood                                     Rising or
-                                                                           Level                 5:00 AM 6:00 AM                                    6:00 AM
-                                                                                   Level   Level                                      Falling
-                   Kelani Ganga             Nagalagam Street         ft    4.00    5.00     7.00     1.80      1.50      Normal                        -
-                   Kelani Ganga             Hanwella                 m     6.50    7.50     9.50     2.92      2.96      Normal                       12.6
-                   Kelani Ganga             Glencourse               m     15.00   15.50   19.00     11.35    11.31      Normal                       19.9
+                                           Islandwide Water Level & Rainfall Situation in Major Rivers
+          DATE :       9-Dec-2026                                                                            TIME :    9:30 AM
+                                                                Gauging Station                                                      Water
+                                                                                                 Water    Water                                  24 Hr RF
+                                                                                  Minor   Major Level at Level at                     Level
+  River Basin       Tributory/River                                       Alert                                        Remarks                   in mm at
+                                                      Station      Unit           Flood   Flood                                     Rising or
+                                                                          Level                 8:00 AM 9:00 AM                                  8:30 AM
+                                                                                  Level   Level                                      Falling
+                   Kelani Ganga            Nagalagam Street         ft    4.00    5.00     7.00     1.00      0.95      Normal                      -
+
+                   Kelani Ganga            Hanwella                 m     6.50    7.50     9.50     3.03      2.98      Normal                     12.6
+
+                   Kelani Ganga            Glencourse               m     15.00   15.50   19.00     11.18    11.10      Normal                     20.4
   Kelani Ganga
     (RB 01)
-                   Kelani Ganga             Kithulgala               m     3.00    4.00     6.00     1.88      1.88      Normal                       25.4
-                   Gurugoda Oya             Holombuwa                m     3.00    4.00     6.00     1.69      1.68      Normal                       33.4
-                   Seethawaka Ganga         Deraniyagala             m     4.80    5.80     7.00     0.82      0.79      Normal                       25.5
-                   Kehelgamu Oya            Norwood                  m     1.50    3.00     4.50     1.02      1.03      Normal                       22.6
-                   Kalu Ganga               Putupaula                m     3.00    4.00     5.00     0.80      0.86      Normal                       4.5
+                   Kelani Ganga            Kithulgala               m     3.00    4.00     6.00     1.83      1.65      Normal                     25.4
+                   Gurugoda Oya            Holombuwa                m     3.00    4.00     6.00     1.64      1.62      Normal                     33.4
+                   Seethawaka Ganga        Deraniyagala             m     4.80    5.80     7.00     0.83      0.83      Normal                     25.5
 
-                   Kalu Ganga               Ellagawa                 m     10.00   10.70   12.20     5.58      5.54      Normal                       8.8
+                   Kehelgamu Oya           Norwood                  m     1.50    3.00     4.50     1.00      1.00      Normal                     22.6
+                   Kalu Ganga              Putupaula                m     3.00    4.00     5.00     0.60      0.52      Normal                     4.5
+
+                   Kalu Ganga              Ellagawa                 m     10.00   10.70   12.20     5.54      5.55      Normal                     8.8
    Kalu Ganga
     (RB 03)
-                   Kalu Ganga               Rathnapura               m     5.20    7.50     9.50     2.20      2.18      Normal                       9.1
-
-                   Maguru Ganga             Magura                   m     4.00    6.00     7.50     1.73      1.72      Normal                       6.0
-                                            Kalawellawa
+                   Kalu Ganga              Rathnapura               m     5.20    7.50     9.50     2.10      2.04      Normal                     9.1
+                   Maguru Ganga            Magura                   m     4.00    6.00     7.50     1.70      1.70      Normal                     6.0
+                                           Kalawellawa
                    Kuda Ganga
-                                            (Millakanda)
-                                                                     m     5.00    6.50     8.00     2.94      2.95      Normal                       6.8
+                                           (Millakanda)
+                                                                    m     5.00    6.50     8.00     2.75      2.60      Normal                     8.0
 
     Gin Ganga
-                   Gin Ganga                Baddegama                m     3.50    4.00     5.00     1.78      1.76      Normal                       1.8
+                   Gin Ganga               Baddegama                m     3.50    4.00     5.00     1.74      1.68      Normal                     1.8
      (RB 09)
-                   Gin Ganga                Thawalama                m     4.00    6.00     7.50     1.91      1.91      Normal                       3.8
-                   Nilwala Ganga            Thalgahagoda             m     1.40    1.70     2.80     1.74      1.74    Minor Flood                    10.1
+                   Gin Ganga               Thawalama                m     4.00    6.00     7.50     1.90      1.90      Normal                     3.8
+                   Nilwala Ganga           Thalgahagoda             m     1.40    1.70     2.80     1.67      1.65       Alert       Falling       10.1
 
   Nilwala Ganga
-                   Nilwala Ganga            Panadugama               m     5.00    6.00     7.50     4.83      4.78      Normal                       11.1
+                   Nilwala Ganga           Panadugama               m     5.00    6.00     7.50     4.72      4.69      Normal                     11.1
      (RB 12)
-                   Nilwala Ganga            Pitabeddara              m     4.00    5.00     6.50     1.59      1.57      Normal                       1.6
-                   Urubokka Ganga           Urawa                    m     2.50    4.00     6.00     1.03      1.03      Normal                       7.2
+                   Nilwala Ganga           Pitabeddara              m     4.00    5.00     6.50     1.55      1.54      Normal                     1.6
+                   Urubokka Ganga          Urawa                    m     2.50    4.00     6.00     1.02      1.01      Normal                     7.2
  Walawe Ganga
    (RB 18)
-                   Walawe Ganga             Moraketiya               m     3.00    5.00     7.00     2.32      2.35      Normal                       3.6
+                   Walawe Ganga            Moraketiya               m     3.00    5.00     7.00     2.67      2.73      Normal                     3.6
 
-                   Kirindi Oya              Thanamalwila             m     4.00    5.00     5.50     1.90      1.90      Normal                       33.9
+                   Kirindi Oya             Thanamalwila             m     4.00    5.00     5.50     1.84      1.82      Normal                     33.9
    Kirindi Oya
      (RB 22)
-                   Kirindi Oya              Wellawaya                m     4.40    5.40     5.90     1.65      1.61      Normal                       30.9
-                   Kuda Oya                 Kuda Oya                 m     6.90    8.40     8.80     2.15      2.09      Normal                       37.6
+                   Kirindi Oya             Wellawaya                m     4.40    5.40     5.90     1.57      1.51      Normal                     31.9
+
+                   Kuda Oya                Kuda Oya                 m     6.90    8.40     8.80     1.94      1.94      Normal                     37.6
  Menik Ganga
    (RB 26)
-              Menik Ganga                   Katharagama              m     4.00    4.60     6.50     1.80      1.75      Normal                       40.3
+              Menik Ganga                  Katharagama              m     4.00    4.60     6.50     1.60      1.52      Normal                     40.3
 Kumbukkan Oya
    (RB 31)
-              Kumbukkan Oya                 Nakkala                  m     5.00    6.00     7.50     3.47      3.66      Normal                       24.4
+              Kumbukkan Oya                Nakkala                  m     5.00    6.00     7.50     3.47      3.22      Normal                     25.4
   Heda Oya
    (RB 36)
-              Heda Oya                      Siyambalanduwa           m     4.50    6.00     7.00     2.37      2.46      Normal                       29.0
+              Heda Oya                     Siyambalanduwa           m     4.50    6.00     7.00     2.46      2.54      Normal                     31.6
  Maduru Oya
    (RB 54)
-              Maduru Oya                    Padiyathalawa            m     4.00    4.50     6.00     3.50      3.60      Normal                      173.2
+              Maduru Oya                   Padiyathalawa            m     4.00    4.50     6.00     7.45      6.70    Major Flood    Falling      219.6
 
-                   Mahaweli Ganga           Manampitiya              m     3.00    4.30     6.00     5.47      5.49    Minor Flood    Rising          38.9
-                   Mahaweli Ganga           Weraganthota             m     5.00    6.00     8.00       -       4.20      Normal                      163.8
+                   Mahaweli Ganga          Manampitiya              m     3.00    4.30     6.00     5.51      5.52    Minor Flood    Rising        38.9
+
+                   Mahaweli Ganga          Weraganthota             m     5.00    6.00     8.00     4.88      4.31      Normal                    232.6
 Mahaweli Ganga
    (RB 60)
-               Mahaweli Ganga               Peradeniya               m     5.00    7.00     9.00     4.44      4.29      Normal                       48.5
-                   Mahaweli Ganga           Nawalapitiya             m     3.50    5.00     6.00     1.66      1.66      Normal                       55.2
+               Mahaweli Ganga              Peradeniya               m     5.00    7.00     9.00     4.00      4.05      Normal                     50.9
 
-                   Badulu Oya               Thaldena                 m     3.00    4.00     5.00     2.35      2.15      Normal                       95.9
+                   Mahaweli Ganga          Nawalapitiya             m     3.50    5.00     6.00     1.66      1.64      Normal                     56.2
+                   Badulu Oya              Thaldena                 m     3.00    4.00     5.00     1.97      2.05      Normal                    115.3
      Yan Oya
      (RB 67)
-                   Yan Oya                  Horowpothana             m     6.00    7.50    10.50     7.18      7.20       Alert       Rising          4.9
+                   Yan Oya                 Horowpothana             m     6.00    7.50    10.50     7.25      7.28       Alert       Rising        5.7
 
-Maa Oya (RB 69) Mukunu Oya                  Yaka Wewa                m     4.00    5.00     6.00     0.65      0.65      Normal                       2.6
+Maa Oya (RB 69) Mukunu Oya                 Yaka Wewa                m     4.00    5.00     6.00     0.64      0.64      Normal                     2.6
  Malwathu Oya
     (RB 90)
-                   Malwathu Oya             Thanthirimale            m     5.00    6.80     7.80       -         -                                    0.0
+                   Malwathu Oya            Thanthirimale            m     5.00    6.80     7.80     4.95      4.96      Normal                     0.0
    Mee Oya
     (RB 95)
-                   Mee Oya                  Galgamuwa                m     4.84    5.94     8.00       -         -                                    5.0
+                   Mee Oya                 Galgamuwa                m     4.84    5.94     8.00     5.83      5.83       Alert                     5.0
   Deduru Oya
     (RB 99)
-                   Deduru Oya               Moragaswewa              m     4.75    6.00     7.00     7.50      7.80    Major Flood    Rising          41.1
+                   Deduru Oya              Moragaswewa              m     4.75    6.00     7.00     7.90      7.94    Major Flood    Rising        41.1
 
     Maha Oya
-                   Maha Oya                 Badalgama                m     5.00    6.20     9.60     4.79      4.80      Normal                       61.9
+                   Maha Oya                Badalgama                m     5.00    6.20     9.60     4.73      4.70      Normal                     61.9
     (RB 102)
-                   Maha Oya                 Giriulla                 m     5.50    6.50     7.50     4.02      3.93      Normal                       56.3
+                   Maha Oya                Giriulla                 m     5.50    6.50     7.50     3.84      3.81      Normal                     56.3
  Attanagalu Oya
     (RB 103)
-                Attanagalu Oya              Dunamale                 m     3.30    4.40     5.50     2.72      2.72      Normal                       28.3
+                Attanagalu Oya             Dunamale                 m     3.30    4.40     5.50     2.68      2.66      Normal                     29.3
 
-Prepared by :      K.K.C.U.Dilshan (H.A.)
-Checked by :       D.P.M.Alwis (H.A.)
+Prepared by :      K.K.C.U.Dilshan (H.A)
+Checked by :       W.A.S.Saumya(H.D.S(Act))
 
-                                                                                                   Eng.L.S. Sooriyabandara                      `
-                                                                                                   Director (Hydrology and Disaster Management)
+                                                                                                  Eng.L.S. Sooriyabandara
+                                                                                                  Director (Hydrology and Disaster Management)
+                                                                 Daily Rainfall
+                                                                   Units in mm
+DATE :        8-Dec-2026
+          ( 24 hrs ending at   8:30 AM on         9-Dec-2026 )
+
+Kelani Ganga Basin (RB 01)
+                                               Gal Oya (RB 44)                               Daduru Oya (RB 99)
+Castlereigh(CEB)                21.0
+Norton(CEB)                     26.7           Ampara                                102.4   Masspotha                                  41.0
+Maussakalle(CEB)                20.0           Inginiyagala(CEB)                     79.0    Amunugama                                  120.4
+Canyon(CEB)                     19.4                                                         Ethiliyagala                               71.4
+Laxapana(CEB)                   23.8           Mahaweli Ganga Basin (RB 60)                  Ma Eliya                                   58.3
+Colombo                          8.0                                                         Daisy Valley                               114.0
+                                               Kotmale(CEB)                          52.4    Diniminiyathanna                           67.9
+Kalu Ganga (RB 03)                             Victoria(CEB)                         172.2
+                                               Randenigala(CEB)                      175.0
+Kukulegama(CEB)                 3.0            Rantembe(CEB)                         177.0
+                                               Bowatenna(CEB)                        165.3
+Walawe Ganga (RB 18)                           Ukuwela(CEB)                          114.6   Max. Rainfall (CEB)
+                                               U.Kothmale(CEB)                       19.2    Rantembe(CEB)                              177.0
+Samanalawewa(CEB)               25.2                                             .
+
+Attanagalu Oya (RB 103)                                                                      Max. Rainfall (ID)
+                                                                                             Weraganthota                               232.6
+Aththanagalla                   27.8
+                                                                                             Notation
+                                                                                             Tr     :- Traced Rainfall
+                                                                                             RB     :- River Basin
+                                                                                             MET :- Department of Meteorology
+                                                                                             ID     :- Irrigation Department
+                                                                                             CEB :- Ceylon Electricity Board
+                                                                                             Res    :- Reservoir
+                                                                                             NA     :- Not Available
+
+                                                                                             Prepared by :   K.K.C.U.Dilshan (H.A)
+
+                                                                                             Checked by :    W.A.S.Saumya(H.D.S(Act))
+
+
+
+
+Eng.L.S. Sooriyabandara
+Director (Hydrology and Disaster Management)
 
