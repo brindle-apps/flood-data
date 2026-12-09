@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T13:25:09.656144+05:30",
+ "updated": "2026-12-09T16:06:17.848692+05:30",
  "items": [
   {
    "title": "Flood Warning for Amban Ganga Sub Basin - RED",
@@ -13,13 +13,6 @@
    "date": "2026-12-08",
    "time": "19:00",
    "pdf": "https://www.dmc.gov.lk/images/dmcreports/Flood_warning_for_Kala_Oya_Basin_-_NO_02_(2026__1796739406.pdf",
-   "level": "amber"
-  },
-  {
-   "title": "Flood warning For Mee Oya Basin",
-   "date": "2026-12-08",
-   "time": "17:45",
-   "pdf": "https://www.dmc.gov.lk/images/dmcreports/Flood_warning_for_Mee_Oya_Basin_-_No_01_-_2026__1796735515.pdf",
    "level": "amber"
   }
  ]
