@@ -1,18 +1,11 @@
 {
- "updated": "2026-12-12T22:57:46.923846+05:30",
+ "updated": "2026-12-13T12:30:22.967544+05:30",
  "items": [
   {
    "title": "Flood Warning for Mahaweli River - No 04 (RED)",
    "date": "2026-12-12",
    "time": "22:30",
    "pdf": "https://www.dmc.gov.lk/images/dmcreports/Flood_Warning__for_Mahaweli_River_-_No_04_-_2026__1797096250.pdf",
-   "level": "red"
-  },
-  {
-   "title": "Flood Warning Mahaweli River",
-   "date": "2026-12-12",
-   "time": "11:30",
-   "pdf": "https://www.dmc.gov.lk/images/dmcreports/Flood_Warning__for_Mahaweli_River_-_No_03_-_2026__1797014078.pdf",
    "level": "red"
   }
  ]
