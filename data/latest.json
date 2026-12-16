@@ -1,6 +1,6 @@
 {
  "source": "Disaster Management Centre, Sri Lanka (dmc.gov.lk)",
- "issued": "2026-12-16T09:30:00+05:30",
+ "issued": "2026-12-16T12:30:00+05:30",
  "stations": [
   {
    "key": "kelani_ganga_nagalagam_street",
@@ -12,12 +12,12 @@
    "major": 2.134,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 0.594
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 0.366
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 0.503
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 0.305
     }
    ],
    "remarks": "Normal",
@@ -34,17 +34,17 @@
    "major": 9.5,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 2.91
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 2.71
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 2.85
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 2.64
     }
    ],
    "remarks": "Normal",
    "trend": null,
-   "rain24h": 19.1
+   "rain24h": 0.0
   },
   {
    "key": "kelani_ganga_glencourse",
@@ -56,17 +56,17 @@
    "major": 19.0,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 10.73
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 10.52
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 10.67
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 10.5
     }
    ],
    "remarks": "Normal",
    "trend": null,
-   "rain24h": 0.8
+   "rain24h": 0.0
   },
   {
    "key": "kelani_ganga_kithulgala",
@@ -78,17 +78,17 @@
    "major": 6.0,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 1.82
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 1.6
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 1.75
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 1.43
     }
    ],
    "remarks": "Normal",
    "trend": null,
-   "rain24h": 21.2
+   "rain24h": 0.0
   },
   {
    "key": "gurugoda_oya_holombuwa",
@@ -100,17 +100,17 @@
    "major": 6.0,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
+     "time": "2026-12-16T11:30:00+05:30",
      "level": 0.8
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 0.8
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 0.81
     }
    ],
    "remarks": "Normal",
    "trend": null,
-   "rain24h": 4.8
+   "rain24h": 0.0
   },
   {
    "key": "seethawaka_ganga_deraniyagala",
@@ -122,17 +122,17 @@
    "major": 7.0,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 0.86
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 0.81
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 0.84
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 0.81
     }
    ],
    "remarks": "Normal",
    "trend": null,
-   "rain24h": 28.6
+   "rain24h": 0.0
   },
   {
    "key": "kehelgamu_oya_norwood",
@@ -144,17 +144,17 @@
    "major": 4.5,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 0.86
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 0.84
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 0.85
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 0.84
     }
    ],
    "remarks": "Normal",
    "trend": null,
-   "rain24h": 6.1
+   "rain24h": 0.0
   },
   {
    "key": "kalu_ganga_putupaula",
@@ -166,17 +166,17 @@
    "major": 5.0,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 1.47
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 1.29
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 1.43
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 1.22
     }
    ],
    "remarks": "Normal",
    "trend": null,
-   "rain24h": 16.1
+   "rain24h": 0.0
   },
   {
    "key": "kalu_ganga_ellagawa",
@@ -188,17 +188,17 @@
    "major": 12.2,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 6.65
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 6.44
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 6.58
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 6.35
     }
    ],
    "remarks": "Normal",
    "trend": null,
-   "rain24h": 70.9
+   "rain24h": 0.0
   },
   {
    "key": "kalu_ganga_rathnapura",
@@ -210,17 +210,17 @@
    "major": 9.5,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 2.26
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 2.07
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 2.19
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 2.0
     }
    ],
    "remarks": "Normal",
    "trend": null,
-   "rain24h": 2.2
+   "rain24h": 0.0
   },
   {
    "key": "maguru_ganga_magura",
@@ -232,17 +232,17 @@
    "major": 7.5,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 2.09
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 1.79
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 1.94
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 1.71
     }
    ],
    "remarks": "Normal",
    "trend": null,
-   "rain24h": 8.4
+   "rain24h": 0.0
   },
   {
    "key": "kuda_ganga_kalawellawa_millakanda",
@@ -254,17 +254,17 @@
    "major": 8.0,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 3.8
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 4.0
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 3.9
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 3.95
     }
    ],
    "remarks": "Normal",
    "trend": null,
-   "rain24h": 70.8
+   "rain24h": 0.0
   },
   {
    "key": "gin_ganga_baddegama",
@@ -276,17 +276,17 @@
    "major": 5.0,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 2.25
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 2.21
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 2.24
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 2.2
     }
    ],
    "remarks": "Normal",
    "trend": null,
-   "rain24h": 1.6
+   "rain24h": 0.0
   },
   {
    "key": "gin_ganga_thawalama",
@@ -298,17 +298,17 @@
    "major": 7.5,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 2.0
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 1.9
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 1.96
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 1.84
     }
    ],
    "remarks": "Normal",
    "trend": null,
-   "rain24h": 10.7
+   "rain24h": 0.0
   },
   {
    "key": "nilwala_ganga_thalgahagoda",
@@ -320,17 +320,17 @@
    "major": 2.8,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 1.12
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 1.1
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
+     "time": "2026-12-16T12:30:00+05:30",
      "level": 1.1
     }
    ],
    "remarks": "Normal",
    "trend": null,
-   "rain24h": 2.3
+   "rain24h": 0.0
   },
   {
    "key": "nilwala_ganga_panadugama",
@@ -342,17 +342,17 @@
    "major": 7.5,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 4.45
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 4.35
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 4.41
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 4.29
     }
    ],
    "remarks": "Normal",
    "trend": null,
-   "rain24h": 8.3
+   "rain24h": 0.0
   },
   {
    "key": "nilwala_ganga_pitabeddara",
@@ -364,17 +364,17 @@
    "major": 6.5,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 1.15
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 1.11
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 1.13
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 1.1
     }
    ],
    "remarks": "Normal",
    "trend": null,
-   "rain24h": 26.8
+   "rain24h": 0.0
   },
   {
    "key": "urubokka_ganga_urawa",
@@ -386,11 +386,11 @@
    "major": 6.0,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 1.13
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 1.12
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
+     "time": "2026-12-16T12:30:00+05:30",
      "level": 1.12
     }
    ],
@@ -408,17 +408,17 @@
    "major": 7.0,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 3.3
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 1.85
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 1.95
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 1.82
     }
    ],
    "remarks": "Normal",
    "trend": null,
-   "rain24h": 3.7
+   "rain24h": 0.0
   },
   {
    "key": "kirindi_oya_thanamalwila",
@@ -430,12 +430,12 @@
    "major": 5.5,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 1.27
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 1.23
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 1.26
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 1.23
     }
    ],
    "remarks": "Normal",
@@ -452,12 +452,12 @@
    "major": 5.9,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 1.1
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 0.89
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 0.89
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 0.9
     }
    ],
    "remarks": "Normal",
@@ -474,12 +474,12 @@
    "major": 8.8,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 1.59
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 1.58
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 1.58
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 1.57
     }
    ],
    "remarks": "Normal",
@@ -496,17 +496,17 @@
    "major": 6.5,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 0.29
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 0.28
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 0.29
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 0.28
     }
    ],
    "remarks": "Normal",
    "trend": null,
-   "rain24h": 2.9
+   "rain24h": 0.0
   },
   {
    "key": "kumbukkan_oya_nakkala",
@@ -518,17 +518,17 @@
    "major": 7.5,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 1.38
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 1.36
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
+     "time": "2026-12-16T12:30:00+05:30",
      "level": 1.36
     }
    ],
    "remarks": "Normal",
    "trend": null,
-   "rain24h": 1.1
+   "rain24h": 0.0
   },
   {
    "key": "heda_oya_siyambalanduwa",
@@ -540,17 +540,17 @@
    "major": 7.0,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 1.05
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 1.04
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 1.05
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 1.02
     }
    ],
    "remarks": "Normal",
    "trend": null,
-   "rain24h": 2.8
+   "rain24h": 0.0
   },
   {
    "key": "maduru_oya_padiyathalawa",
@@ -562,17 +562,17 @@
    "major": 6.0,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 1.16
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 1.12
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 1.16
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 1.11
     }
    ],
    "remarks": "Normal",
    "trend": null,
-   "rain24h": 5.5
+   "rain24h": 0.0
   },
   {
    "key": "mahaweli_ganga_manampitiya",
@@ -584,12 +584,12 @@
    "major": 6.0,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 2.97
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 2.94
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 2.96
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 2.93
     }
    ],
    "remarks": "Normal",
@@ -606,17 +606,17 @@
    "major": 8.0,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": -0.97
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": -1.03
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": -1.0
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": -1.04
     }
    ],
    "remarks": "Normal",
    "trend": null,
-   "rain24h": 6.0
+   "rain24h": 0.0
   },
   {
    "key": "mahaweli_ganga_peradeniya",
@@ -628,12 +628,12 @@
    "major": 9.0,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 3.3
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 3.28
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 3.3
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 3.27
     }
    ],
    "remarks": "Normal",
@@ -650,12 +650,12 @@
    "major": 6.0,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 1.23
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 1.22
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 1.23
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 1.22
     }
    ],
    "remarks": "Normal",
@@ -672,17 +672,17 @@
    "major": 5.0,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 0.84
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 0.83
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 0.83
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 0.82
     }
    ],
    "remarks": "Normal",
    "trend": null,
-   "rain24h": 0.9
+   "rain24h": 0.0
   },
   {
    "key": "yan_oya_horowpothana",
@@ -694,12 +694,12 @@
    "major": 10.5,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 2.39
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 2.32
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 2.37
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 2.3
     }
    ],
    "remarks": "Normal",
@@ -716,11 +716,11 @@
    "major": 6.0,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
+     "time": "2026-12-16T11:30:00+05:30",
      "level": 0.57
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
+     "time": "2026-12-16T12:30:00+05:30",
      "level": 0.57
     }
    ],
@@ -738,12 +738,12 @@
    "major": 7.8,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 2.34
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 2.28
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 2.32
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 2.26
     }
    ],
    "remarks": "Normal",
@@ -760,12 +760,12 @@
    "major": 8.0,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
+     "time": "2026-12-16T11:30:00+05:30",
      "level": 1.03
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 1.03
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 1.02
     }
    ],
    "remarks": "Normal",
@@ -782,12 +782,12 @@
    "major": 7.0,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 2.6
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 2.46
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 2.56
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 2.42
     }
    ],
    "remarks": "Normal",
@@ -804,12 +804,12 @@
    "major": 9.6,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 3.2
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 3.12
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 3.18
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 3.1
     }
    ],
    "remarks": "Normal",
@@ -826,12 +826,12 @@
    "major": 7.5,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 2.04
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 1.87
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 1.98
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 1.84
     }
    ],
    "remarks": "Normal",
@@ -848,18 +848,18 @@
    "major": 5.5,
    "readings": [
     {
-     "time": "2026-12-16T08:00:00+05:30",
-     "level": 2.48
+     "time": "2026-12-16T11:30:00+05:30",
+     "level": 2.4
     },
     {
-     "time": "2026-12-16T09:00:00+05:30",
-     "level": 2.44
+     "time": "2026-12-16T12:30:00+05:30",
+     "level": 2.38
     }
    ],
    "remarks": "Normal",
    "trend": null,
-   "rain24h": 10.6
+   "rain24h": 0.0
   }
  ],
- "pdf": "https://www.dmc.gov.lk/images/dmcreports/Water_level_&_Rainfall_2026__1797393838.pdf"
+ "pdf": "https://www.dmc.gov.lk/images/dmcreports/Water_level_&_Rainfall_2026__1797404343.pdf"
 }
