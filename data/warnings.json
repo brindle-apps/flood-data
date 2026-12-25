@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-16T10:28:29.064681+05:30",
+ "updated": "2026-12-25T22:14:32.199193+05:30",
  "items": [
   {
-   "title": "Withdrawal of Flood warning",
-   "date": "2026-12-16",
-   "time": "10:00",
-   "pdf": "https://www.dmc.gov.lk/images/dmcreports/Withdrawal_of_Flood_warning_at_1000hrs_on_2026__1797396875.pdf",
-   "level": ""
+   "title": "Flood Warning for Mahaweli River",
+   "date": "2026-12-25",
+   "time": "21:30",
+   "pdf": "https://www.dmc.gov.lk/images/dmcreports/Flood_Warning__for_Mahaweli_River_-_No_01_-_2026__1798217002.pdf",
+   "level": "amber"
   }
  ]
 }
